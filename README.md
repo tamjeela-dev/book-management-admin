@@ -8,11 +8,11 @@ A responsive **Book Management Admin Dashboard** built with **Vue.js 3** and int
 
 - 📖 View all books
 - ➕ Add a new book
-- ✏️ Edit existing book details
+- ✏️ Edit existing book
 - ❌ Delete books
 - 🔄 Laravel REST API Integration
 - 📦 Pinia State Management
-- 🧭 Vue Router Navigation
+- 🧭 Vue Router
 - 📱 Responsive Design
 - ✅ Form Validation
 - 📌 Sticky Navigation Bar
@@ -23,6 +23,7 @@ A responsive **Book Management Admin Dashboard** built with **Vue.js 3** and int
 ## 🛠 Technologies Used
 
 ### Frontend
+
 - Vue.js 3
 - Pinia
 - Vue Router
@@ -30,6 +31,7 @@ A responsive **Book Management Admin Dashboard** built with **Vue.js 3** and int
 - Bootstrap 5
 
 ### Backend
+
 - Laravel 12
 - MySQL
 - REST API
@@ -68,7 +70,7 @@ src/
 ## 🚀 CRUD Operations
 
 | Operation | Method | Endpoint |
-|-----------|--------|----------|
+| ---------- | ------ | ---------------- |
 | Get All Books | GET | `/api/books` |
 | Get Single Book | GET | `/api/books/{id}` |
 | Add Book | POST | `/api/books` |
@@ -79,25 +81,25 @@ src/
 
 ## ⚙️ Installation
 
-### Clone the repository
+Clone the repository
 
 ```bash
 git clone https://github.com/tamjeela-dev/book-management-admin.git
 ```
 
-### Go to project directory
+Go to project directory
 
 ```bash
 cd book-management-admin
 ```
 
-### Install dependencies
+Install dependencies
 
 ```bash
 npm install
 ```
 
-### Run the development server
+Run the development server
 
 ```bash
 npm run dev
@@ -111,13 +113,9 @@ npm run dev
 
 ![Dashboard](screenshots/dashboard.png)
 
----
-
 ### ➕ Add Book
 
 ![Add Book](screenshots/addBook.png)
-
----
 
 ### ✏️ Edit Book
 
@@ -127,12 +125,12 @@ npm run dev
 
 ## 🎯 Future Improvements
 
-- 🖼 Image Upload
-- 🔍 Search Books
-- 📄 Pagination
-- 🔐 Authentication
-- 📊 Dashboard Statistics
-- 🔔 Toast Notifications
+- Image Upload
+- Search Books
+- Pagination
+- Authentication
+- Dashboard Statistics
+- Toast Notifications
 
 ---
 
@@ -140,13 +138,10 @@ npm run dev
 
 **Tamjeela Shabeer**
 
-GitHub:  
-https://github.com/tamjeela-dev
+GitHub: https://github.com/tamjeela-dev
 
 ---
 
 ## ⭐ Support
 
 If you found this project helpful, please consider giving it a ⭐ on GitHub.
-
-Thank you for visiting this repository!
