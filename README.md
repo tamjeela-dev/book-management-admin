@@ -1,38 +1,152 @@
-# book-managment
+# 📚 Vue Book Management Admin
 
-This template should help get you started developing with Vue 3 in Vite.
+A responsive **Book Management Admin Dashboard** built with **Vue.js 3** and integrated with a **Laravel REST API**. This application allows administrators to perform complete CRUD (Create, Read, Update, Delete) operations on books.
 
-## Recommended IDE Setup
+---
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## ✨ Features
 
-## Recommended Browser Setup
+- 📖 View all books
+- ➕ Add a new book
+- ✏️ Edit existing book details
+- ❌ Delete books
+- 🔄 Laravel REST API Integration
+- 📦 Pinia State Management
+- 🧭 Vue Router Navigation
+- 📱 Responsive Design
+- ✅ Form Validation
+- 📌 Sticky Navigation Bar
+- 🎨 Bootstrap 5 UI
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+---
 
-## Customize configuration
+## 🛠 Technologies Used
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+### Frontend
+- Vue.js 3
+- Pinia
+- Vue Router
+- Axios
+- Bootstrap 5
 
-## Project Setup
+### Backend
+- Laravel 12
+- MySQL
+- REST API
 
-```sh
+---
+
+## 📂 Project Structure
+
+```text
+src/
+│
+├── assets/
+├── components/
+│   └── NavBar.vue
+│
+├── router/
+│   └── index.js
+│
+├── services/
+│   └── api.js
+│
+├── store/
+│   └── bookStore.js
+│
+├── views/
+│   ├── Dashboard.vue
+│   ├── AddBook.vue
+│   └── EditBook.vue
+│
+├── App.vue
+└── main.js
+```
+
+---
+
+## 🚀 CRUD Operations
+
+| Operation | Method | Endpoint |
+|-----------|--------|----------|
+| Get All Books | GET | `/api/books` |
+| Get Single Book | GET | `/api/books/{id}` |
+| Add Book | POST | `/api/books` |
+| Update Book | PUT | `/api/books/{id}` |
+| Delete Book | DELETE | `/api/books/{id}` |
+
+---
+
+## ⚙️ Installation
+
+### Clone the repository
+
+```bash
+git clone https://github.com/tamjeela-dev/book-management-admin.git
+```
+
+### Go to project directory
+
+```bash
+cd book-management-admin
+```
+
+### Install dependencies
+
+```bash
 npm install
 ```
 
-### Compile and Hot-Reload for Development
+### Run the development server
 
-```sh
+```bash
 npm run dev
 ```
 
-### Compile and Minify for Production
+---
 
-```sh
-npm run build
-```
+## 📸 Screenshots
+
+### 📖 Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+---
+
+### ➕ Add Book
+
+![Add Book](screenshots/addBook.png)
+
+---
+
+### ✏️ Edit Book
+
+![Edit Book](screenshots/editBook.png)
+
+---
+
+## 🎯 Future Improvements
+
+- 🖼 Image Upload
+- 🔍 Search Books
+- 📄 Pagination
+- 🔐 Authentication
+- 📊 Dashboard Statistics
+- 🔔 Toast Notifications
+
+---
+
+## 👩‍💻 Author
+
+**Tamjeela Shabeer**
+
+GitHub:  
+https://github.com/tamjeela-dev
+
+---
+
+## ⭐ Support
+
+If you found this project helpful, please consider giving it a ⭐ on GitHub.
+
+Thank you for visiting this repository!
